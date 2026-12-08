@@ -629,6 +629,125 @@
    "start": "2026-12-05",
    "end": "2026-12-15",
    "url": "https://www.flipkart.com/"
+  },
+  {
+   "id": "sbi-amazon-dec26",
+   "title": "10% off on Amazon with SBI cards (EMI only)",
+   "detail": "Minimum ₹5,000; up to ₹1,000 per card (₹500 on home, kitchen and furniture), plus bonus discounts up to ₹6,000 on bigger orders. EMI purchases only. Not on Cashback SBI, Flipkart SBI or Paytm SBI cards.",
+   "bank": "SBI",
+   "cards": [],
+   "tags": [
+    "amazon"
+   ],
+   "start": "2026-11-15",
+   "end": "2026-12-31",
+   "url": "https://www.sbicard.com/en/personal/offer/amazon-nov26.page"
+  },
+  {
+   "id": "sbi-flipkart-dec26",
+   "title": "10% off on Flipkart with SBI cards (EMI only)",
+   "detail": "Minimum ₹4,990; up to ₹1,000 per card (₹750 on mobiles), plus bonus discounts up to ₹6,500 on bigger orders. EMI purchases only, not grocery. Not on Cashback SBI or Paytm SBI cards.",
+   "bank": "SBI",
+   "cards": [],
+   "tags": [
+    "flipkart"
+   ],
+   "start": "2026-11-15",
+   "end": "2026-12-31",
+   "url": "https://www.sbicard.com/en/personal/offer/flipkart-nov26.page"
+  },
+  {
+   "id": "axis-mmt-intl-dec26",
+   "title": "20% off international flights and hotels on MakeMyTrip, up to ₹20,000",
+   "detail": "Axis Bank credit cards, on Wednesdays. Check the minimum booking and code on the offer page.",
+   "bank": "AXIS",
+   "cards": [],
+   "tags": [
+    "travel_online",
+    "intl"
+   ],
+   "start": "2026-12-08",
+   "end": "2026-12-31",
+   "url": "https://www.axisbank.com/grab-deals"
+  },
+  {
+   "id": "axis-airindia-dec26",
+   "title": "Extra ₹3,000 off on Air India",
+   "detail": "Axis Bank credit and debit cards. Check the minimum booking on the offer page.",
+   "bank": "AXIS",
+   "cards": [],
+   "tags": [
+    "travel_online"
+   ],
+   "start": "2026-12-08",
+   "end": "2026-12-31",
+   "url": "https://www.axisbank.com/grab-deals"
+  },
+  {
+   "id": "axis-cleartrip-dec26",
+   "title": "Instant discount on Cleartrip bookings",
+   "detail": "Axis Bank credit and debit cards. Amount and code on the offer page.",
+   "bank": "AXIS",
+   "cards": [],
+   "tags": [
+    "travel_online"
+   ],
+   "start": "2026-12-08",
+   "end": "2026-12-31",
+   "url": "https://www.axisbank.com/grab-deals"
+  },
+  {
+   "id": "axis-tatacliq-dec26",
+   "title": "12% off on Tata CLiQ, up to ₹1,500",
+   "detail": "Axis Bank credit card EMI purchases.",
+   "bank": "AXIS",
+   "cards": [],
+   "tags": [
+    "tata",
+    "online_shopping"
+   ],
+   "start": "2026-12-08",
+   "end": "2026-12-31",
+   "url": "https://www.axisbank.com/grab-deals"
+  },
+  {
+   "id": "axis-ajio-2027",
+   "title": "Flat 20% off on Ajio orders above ₹999",
+   "detail": "Axis Bank credit and debit cards.",
+   "bank": "AXIS",
+   "cards": [],
+   "tags": [
+    "online_shopping"
+   ],
+   "start": "2026-12-08",
+   "end": "2027-07-31",
+   "url": "https://www.axisbank.com/grab-deals"
+  },
+  {
+   "id": "axis-pepperfry-dec26",
+   "title": "5% off on Pepperfry, up to ₹11,000",
+   "detail": "Axis Bank credit and debit cards.",
+   "bank": "AXIS",
+   "cards": [],
+   "tags": [
+    "online_shopping"
+   ],
+   "start": "2026-12-08",
+   "end": "2026-12-31",
+   "url": "https://www.axisbank.com/grab-deals"
+  },
+  {
+   "id": "axis-dining-2027",
+   "title": "Up to ₹1,000 off at restaurants (Axis Dining Delights)",
+   "detail": "Booked through EazyDiner at 10,000+ restaurants, with Axis Bank credit and debit cards.",
+   "bank": "AXIS",
+   "cards": [],
+   "tags": [
+    "dining"
+   ],
+   "start": "2026-12-08",
+   "end": "2027-03-31",
+   "url": "https://www.axisbank.com/grab-deals"
   }
  ]
 }
