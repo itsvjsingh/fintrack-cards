@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-14",
+ "as_of": "2026-12-08",
  "note": "Card terms used by FinTrack. Updated weekly; phones and the laptop pick up changes within a week without an app update.",
  "cards": [
   {
@@ -616,5 +616,19 @@
    ]
   }
  ],
- "offers": []
+ "offers": [
+  {
+   "id": "flipkart-buybuy-hdfc-2026",
+   "title": "10% off on Flipkart with HDFC credit cards",
+   "detail": "Flipkart Buy Buy sale, 5 to 15 Dec. Instant discount on HDFC Bank credit cards, including EasyEMI. Check the cap and minimum order on Flipkart's offer page before paying.",
+   "bank": "HDFC",
+   "cards": [],
+   "tags": [
+    "flipkart"
+   ],
+   "start": "2026-12-05",
+   "end": "2026-12-15",
+   "url": "https://www.flipkart.com/"
+  }
+ ]
 }
