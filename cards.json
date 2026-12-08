@@ -1,0 +1,620 @@
+{
+ "as_of": "2026-11-14",
+ "note": "Card terms used by FinTrack. Updated weekly; phones and the laptop pick up changes within a week without an app update.",
+ "cards": [
+  {
+   "id": "hdfc_millennia",
+   "name": "HDFC Millennia",
+   "bank": "HDFC",
+   "owned_match": "millennia",
+   "fee": 1000,
+   "waiver": 100000,
+   "min_income": 420000,
+   "rules": [
+    {
+     "label": "Amazon, Flipkart, Myntra, Swiggy, Zomato, Uber, BookMyShow, Cult.fit, Tata CLiQ",
+     "tags": [
+      "amazon",
+      "flipkart",
+      "myntra",
+      "swiggy",
+      "zomato",
+      "uber",
+      "bookmyshow",
+      "cult"
+     ],
+     "rate": 0.05,
+     "cap": 1000,
+     "group": "m5"
+    }
+   ],
+   "base": 0.01,
+   "base_cap": 1000,
+   "exclude": [
+    "fuel",
+    "rent",
+    "wallet"
+   ],
+   "notes": "Cashback as CashPoints; 5% capped at about ₹1,000 a month.",
+   "reward_unit": "CashPoints",
+   "point_value": 1.0,
+   "how_to_use": [
+    "Use it for Amazon, Flipkart, Myntra, Swiggy, Zomato, Uber, BookMyShow and Cult.fit: 5%, up to about ₹1,000 back a month.",
+    "Redeem CashPoints against your card bill (HDFC NetBanking → Credit Cards → Redeem) once you have 500 or more; 1 CashPoint = ₹1 this way. They lapse after about 2 years.",
+    "Don't use it for fuel, rent or wallet top-ups: they earn nothing."
+   ],
+   "forex": 0.035,
+   "features": [
+    "5% on Amazon, Flipkart, Myntra, Swiggy, Zomato, Uber, BookMyShow, Cult.fit, Tata CLiQ (about ₹1,000 a month cap)",
+    "1% on everything else (capped)",
+    "4 domestic lounge visits a year after spending milestones"
+   ],
+   "watch_out": [
+    "Fuel, rent and wallet loads earn nothing",
+    "₹1,000 fee, waived at ₹1 lakh spend"
+   ]
+  },
+  {
+   "id": "hdfc_tataneu_plus",
+   "name": "HDFC Tata Neu Plus",
+   "bank": "HDFC",
+   "owned_match": "neu\\s*plus|tata\\s*neu",
+   "fee": 499,
+   "waiver": 100000,
+   "min_income": 300000,
+   "rules": [
+    {
+     "label": "Tata brands (BigBasket, Croma, 1mg, Tata CLiQ, Westside, Taj…)",
+     "tags": [
+      "tata",
+      "bigbasket"
+     ],
+     "rate": 0.02,
+     "cap": null
+    }
+   ],
+   "base": 0.01,
+   "base_cap": null,
+   "exclude": [
+    "fuel",
+    "rent",
+    "wallet"
+   ],
+   "notes": "Rewards as NeuCoins (1 NeuCoin = ₹1 on Tata Neu). RuPay version also earns on UPI.",
+   "reward_unit": "NeuCoins",
+   "point_value": 1.0,
+   "how_to_use": [
+    "Use it for BigBasket, Croma, 1mg, Tata CLiQ, Westside, Taj and Air India, best through the Tata Neu app, where NeuCoins are added on top.",
+    "Spend NeuCoins on the Tata Neu app or at Tata stores (1 NeuCoin = ₹1) before they expire.",
+    "If your Tata-brand spending is small, its fee is hard to earn back; see the verdict below."
+   ],
+   "forex": 0.035,
+   "features": [
+    "2% NeuCoins on Tata brands, more through the Tata Neu app",
+    "1% elsewhere; RuPay version also earns on UPI"
+   ],
+   "watch_out": [
+    "Only worth its fee with steady Tata-brand spending"
+   ]
+  },
+  {
+   "id": "icici_amazon_pay",
+   "name": "ICICI Amazon Pay",
+   "bank": "ICICI",
+   "owned_match": "amazon",
+   "fee": 0,
+   "waiver": 0,
+   "min_income": 300000,
+   "rules": [
+    {
+     "label": "Amazon (with Prime; 3% without)",
+     "tags": [
+      "amazon"
+     ],
+     "rate": 0.05,
+     "cap": null
+    }
+   ],
+   "base": 0.01,
+   "base_cap": null,
+   "exclude": [
+    "fuel",
+    "wallet"
+   ],
+   "notes": "Lifetime free. Unlimited cashback credited as Amazon Pay balance.",
+   "reward_unit": "Cashback",
+   "point_value": 1.0,
+   "how_to_use": [
+    "Use it for every Amazon order: 5% back with Prime, 3% without, no limit.",
+    "Paying bills, recharges and Amazon Pay partner merchants through Amazon Pay earns 2%.",
+    "Cashback arrives as Amazon Pay balance after the statement; spend it on Amazon or bills, it doesn't expire."
+   ],
+   "forex": 0.0199,
+   "features": [
+    "5% on Amazon with Prime (3% without), no limit",
+    "2% on Amazon Pay partner merchants and bills",
+    "1% elsewhere",
+    "Lifetime free"
+   ],
+   "watch_out": [
+    "Cashback comes as Amazon Pay balance"
+   ]
+  },
+  {
+   "id": "icici_platinum",
+   "name": "ICICI Platinum",
+   "bank": "ICICI",
+   "owned_match": "platinum",
+   "fee": 0,
+   "waiver": 0,
+   "min_income": 200000,
+   "rules": [],
+   "base": 0.005,
+   "base_cap": null,
+   "exclude": [
+    "fuel",
+    "wallet"
+   ],
+   "notes": "Basic lifetime-free card. Weak rewards; useful for credit history.",
+   "reward_unit": "Reward points",
+   "point_value": 0.25,
+   "how_to_use": [
+    "Rewards are low, so it isn't the card to use for shopping.",
+    "Keep it for its age and limit, which help your credit score, and use it for one small bill every few months so ICICI doesn't close it for inactivity.",
+    "Redeem points through ICICI's rewards catalogue before they lapse; they're worth about ₹0.25 each."
+   ],
+   "forex": 0.035,
+   "features": [
+    "Lifetime free",
+    "Low rewards (about 0.5%)"
+   ],
+   "watch_out": []
+  },
+  {
+   "id": "axis_flipkart",
+   "name": "Flipkart Axis Bank",
+   "bank": "AXIS",
+   "owned_match": "flipkart",
+   "fee": 500,
+   "waiver": 350000,
+   "min_income": 300000,
+   "rules": [
+    {
+     "label": "Myntra",
+     "tags": [
+      "myntra"
+     ],
+     "rate": 0.075,
+     "cap": 1333
+    },
+    {
+     "label": "Flipkart, Cleartrip",
+     "tags": [
+      "flipkart"
+     ],
+     "rate": 0.05,
+     "cap": 1333
+    },
+    {
+     "label": "Swiggy, Uber, PVR, Cult.fit",
+     "tags": [
+      "swiggy",
+      "uber",
+      "pvr",
+      "cult"
+     ],
+     "rate": 0.04,
+     "cap": null
+    }
+   ],
+   "base": 0.01,
+   "base_cap": null,
+   "exclude": [
+    "fuel",
+    "rent",
+    "wallet",
+    "utilities",
+    "insurance"
+   ],
+   "notes": "Flipkart and Myntra caps are about ₹4,000 a quarter each.",
+   "reward_unit": "Cashback",
+   "point_value": 1.0,
+   "how_to_use": [
+    "Use it for Myntra (7.5%), Flipkart and Cleartrip (5%), and Swiggy, Uber, PVR and Cult.fit (4%).",
+    "Cashback is credited to the card automatically with the next statement; nothing to redeem.",
+    "Fuel, rent, wallets, utility bills, insurance and EMIs earn nothing on it: use another card."
+   ],
+   "forex": 0.035,
+   "features": [
+    "7.5% Myntra, 5% Flipkart and Cleartrip (capped per quarter)",
+    "4% Swiggy, Uber, PVR, Cult.fit",
+    "1% elsewhere, credited automatically"
+   ],
+   "watch_out": [
+    "Nothing on fuel, rent, wallets, utilities, insurance, EMIs"
+   ]
+  },
+  {
+   "id": "sbi_cashback",
+   "name": "SBI Cashback",
+   "bank": "SBI",
+   "owned_match": "sbi\\s*cashback",
+   "fee": 999,
+   "waiver": 200000,
+   "min_income": 360000,
+   "rules": [
+    {
+     "label": "All online spends",
+     "tags": [
+      "online"
+     ],
+     "rate": 0.05,
+     "cap": 5000,
+     "group": "sbi"
+    }
+   ],
+   "base": 0.01,
+   "base_cap": 5000,
+   "base_group": "sbi",
+   "exclude": [
+    "fuel",
+    "rent",
+    "wallet",
+    "utilities",
+    "insurance"
+   ],
+   "notes": "Simple: 5% on almost any online purchase, ₹5,000 monthly cap on all cashback.",
+   "forex": 0.035,
+   "features": [
+    "5% on almost any online purchase",
+    "1% offline",
+    "Cashback credited automatically"
+   ],
+   "watch_out": [
+    "₹5,000 a month cap on all cashback",
+    "Nothing on rent, wallets, utilities, insurance, fuel",
+    "₹999 fee, waived at ₹2 lakh"
+   ]
+  },
+  {
+   "id": "swiggy_hdfc",
+   "name": "Swiggy HDFC Bank",
+   "bank": "HDFC",
+   "owned_match": "swiggy",
+   "fee": 500,
+   "waiver": 200000,
+   "min_income": 180000,
+   "rules": [
+    {
+     "label": "Swiggy (food, Instamart, Dineout)",
+     "tags": [
+      "swiggy"
+     ],
+     "rate": 0.1,
+     "cap": 1500
+    },
+    {
+     "label": "Online shopping (Amazon, Flipkart, Myntra, apparel, electronics…)",
+     "tags": [
+      "amazon",
+      "flipkart",
+      "myntra",
+      "online_shopping",
+      "ott",
+      "bookmyshow"
+     ],
+     "rate": 0.05,
+     "cap": 1500
+    }
+   ],
+   "base": 0.01,
+   "base_cap": 500,
+   "exclude": [
+    "fuel",
+    "rent",
+    "wallet"
+   ],
+   "notes": "Best if Swiggy is one of your biggest spends.",
+   "forex": 0.035,
+   "features": [
+    "10% on Swiggy (food, Instamart, Dineout)",
+    "5% on most online shopping",
+    "1% elsewhere"
+   ],
+   "watch_out": [
+    "Caps of ₹1,500 a month per group"
+   ]
+  },
+  {
+   "id": "airtel_axis",
+   "name": "Airtel Axis Bank",
+   "bank": "AXIS",
+   "owned_match": "airtel",
+   "fee": 500,
+   "waiver": 200000,
+   "min_income": 300000,
+   "rules": [
+    {
+     "label": "Airtel bills via Airtel Thanks",
+     "tags": [
+      "airtel"
+     ],
+     "rate": 0.25,
+     "cap": 250
+    },
+    {
+     "label": "Electricity, gas, water via Airtel Thanks",
+     "tags": [
+      "utilities"
+     ],
+     "rate": 0.1,
+     "cap": 250
+    },
+    {
+     "label": "Swiggy, Zomato, BigBasket",
+     "tags": [
+      "swiggy",
+      "zomato",
+      "bigbasket"
+     ],
+     "rate": 0.1,
+     "cap": 500
+    }
+   ],
+   "base": 0.01,
+   "base_cap": null,
+   "exclude": [
+    "fuel",
+    "rent",
+    "wallet"
+   ],
+   "notes": "Strong for bills and food delivery; utility cashback only when paid through Airtel Thanks.",
+   "forex": 0.035,
+   "features": [
+    "25% on Airtel bills, 10% on electricity/gas/water via Airtel Thanks",
+    "10% on Swiggy, Zomato, BigBasket",
+    "1% elsewhere"
+   ],
+   "watch_out": [
+    "Low monthly caps; utility cashback only through Airtel Thanks"
+   ]
+  },
+  {
+   "id": "axis_ace",
+   "name": "Axis ACE",
+   "bank": "AXIS",
+   "owned_match": "\\bace\\b",
+   "fee": 499,
+   "waiver": 200000,
+   "min_income": 300000,
+   "rules": [
+    {
+     "label": "Bills and recharges via Google Pay",
+     "tags": [
+      "utilities"
+     ],
+     "rate": 0.05,
+     "cap": 500,
+     "group": "ace"
+    },
+    {
+     "label": "Swiggy, Zomato, Ola",
+     "tags": [
+      "swiggy",
+      "zomato",
+      "ola"
+     ],
+     "rate": 0.04,
+     "cap": 500,
+     "group": "ace"
+    }
+   ],
+   "base": 0.015,
+   "base_cap": null,
+   "exclude": [
+    "fuel",
+    "rent",
+    "wallet",
+    "insurance"
+   ],
+   "notes": "1.5% on most other spends; bill cashback only through Google Pay.",
+   "forex": 0.035,
+   "features": [
+    "1.5% on almost everything, no cap",
+    "5% on bills and recharges paid through Google Pay",
+    "4% on Swiggy, Zomato, Ola",
+    "Fee waived at ₹2 lakh a year"
+   ],
+   "watch_out": [
+    "Extras share a ₹500 a month cap",
+    "Nothing on fuel, rent, wallets, insurance"
+   ]
+  },
+  {
+   "id": "hsbc_live_plus",
+   "name": "HSBC Live+",
+   "bank": "HSBC",
+   "owned_match": "live\\s*\\+|live plus",
+   "fee": 999,
+   "waiver": 200000,
+   "min_income": 400000,
+   "rules": [
+    {
+     "label": "Dining, food delivery and groceries",
+     "tags": [
+      "dining",
+      "grocery",
+      "swiggy",
+      "zomato",
+      "quick_grocery",
+      "bigbasket"
+     ],
+     "rate": 0.1,
+     "cap": 1000
+    }
+   ],
+   "base": 0.015,
+   "base_cap": null,
+   "exclude": [
+    "fuel",
+    "rent",
+    "wallet"
+   ],
+   "notes": "Available in larger cities (Mumbai included).",
+   "forex": 0.035,
+   "features": [
+    "10% on dining, food delivery and groceries (₹1,000 a month cap)",
+    "1.5% on everything else, no cap"
+   ],
+   "watch_out": [
+    "Only in larger cities",
+    "₹999 fee, waived at ₹2 lakh"
+   ]
+  },
+  {
+   "id": "hdfc_tataneu_infinity",
+   "name": "HDFC Tata Neu Infinity",
+   "bank": "HDFC",
+   "owned_match": "neu\\s*infinity",
+   "fee": 1499,
+   "waiver": 300000,
+   "min_income": 1200000,
+   "rules": [
+    {
+     "label": "Tata brands",
+     "tags": [
+      "tata",
+      "bigbasket"
+     ],
+     "rate": 0.05,
+     "cap": null
+    }
+   ],
+   "base": 0.015,
+   "base_cap": null,
+   "exclude": [
+    "fuel",
+    "rent",
+    "wallet"
+   ],
+   "notes": "Upgrade from Neu Plus once income and spending are higher.",
+   "forex": 0.02,
+   "features": [
+    "5% NeuCoins on Tata brands",
+    "1.5% elsewhere, also on UPI (RuPay)",
+    "Airport lounges"
+   ],
+   "watch_out": [
+    "Needs a higher income",
+    "₹1,499 fee, waived at ₹3 lakh"
+   ]
+  },
+  {
+   "id": "scapia_federal",
+   "name": "Scapia Federal Bank",
+   "bank": "FEDERAL",
+   "owned_match": "scapia",
+   "fee": 0,
+   "waiver": 0,
+   "min_income": 300000,
+   "rules": [
+    {
+     "label": "International spends (0% forex markup)",
+     "tags": [
+      "intl"
+     ],
+     "rate": 0.02,
+     "cap": null
+    },
+    {
+     "label": "Travel booked in the Scapia app",
+     "tags": [
+      "travel_online"
+     ],
+     "rate": 0.04,
+     "cap": null
+    }
+   ],
+   "base": 0.02,
+   "base_cap": null,
+   "exclude": [
+    "fuel",
+    "rent",
+    "wallet"
+   ],
+   "notes": "Lifetime free travel card with no forex markup; rewards are Scapia coins used on travel bookings.",
+   "forex": 0.0,
+   "features": [
+    "0% forex markup on international spends",
+    "Rewards as Scapia coins, higher on travel booked in its app",
+    "Lifetime free"
+   ],
+   "watch_out": [
+    "Coins are only usable on travel bookings in the Scapia app"
+   ]
+  },
+  {
+   "id": "idfc_wow",
+   "name": "IDFC FIRST WOW",
+   "bank": "IDFC",
+   "owned_match": "\\bwow\\b",
+   "fee": 0,
+   "waiver": 0,
+   "min_income": 0,
+   "rules": [],
+   "base": 0.005,
+   "base_cap": null,
+   "exclude": [
+    "fuel",
+    "rent",
+    "wallet"
+   ],
+   "notes": "Backed by a fixed deposit; no income proof needed and no forex markup. Good only for travel abroad.",
+   "forex": 0.0,
+   "features": [
+    "0% forex markup",
+    "Issued against a fixed deposit, so no income proof",
+    "Lifetime free"
+   ],
+   "watch_out": [
+    "Low rewards at home; ties up money in an FD"
+   ]
+  },
+  {
+   "id": "irctc_sbi",
+   "name": "IRCTC SBI (RuPay)",
+   "bank": "SBI",
+   "owned_match": "irctc",
+   "fee": 500,
+   "waiver": 300000,
+   "min_income": 240000,
+   "rules": [
+    {
+     "label": "AC train tickets on IRCTC",
+     "tags": [
+      "irctc"
+     ],
+     "rate": 0.1,
+     "cap": null
+    }
+   ],
+   "base": 0.0025,
+   "base_cap": null,
+   "exclude": [
+    "fuel",
+    "rent",
+    "wallet"
+   ],
+   "notes": "Only worth it if you book AC train tickets on IRCTC often.",
+   "forex": 0.035,
+   "features": [
+    "Up to 10% back on AC train tickets booked on IRCTC",
+    "IRCTC transaction fee waived"
+   ],
+   "watch_out": [
+    "Little value outside IRCTC"
+   ]
+  }
+ ],
+ "offers": []
+}
