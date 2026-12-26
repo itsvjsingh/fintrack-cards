@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-26",
+ "as_of": "2026-12-27",
  "note": "Card terms used by FinTrack. Updated weekly; phones and the laptop pick up changes within a week without an app update.",
  "cards": [
   {
@@ -47,10 +47,10 @@
    "features": [
     "5% on Amazon, Flipkart, Myntra, Swiggy, Zomato, Uber, BookMyShow, Cult.fit, Tata CLiQ (about ₹1,000 a month cap)",
     "1% on everything else (capped)",
-    "4 domestic lounge visits a year after spending milestones"
+    "₹1,000 voucher or a domestic lounge visit for each calendar quarter you spend ₹1 lakh"
    ],
    "watch_out": [
-    "Fuel, rent and wallet loads earn nothing",
+    "Fuel, rent, wallet loads, EMI and government payments earn nothing",
     "₹1,000 fee, waived at ₹1 lakh spend"
    ]
   },
@@ -85,7 +85,7 @@
    "point_value": 1.0,
    "how_to_use": [
     "Use it for BigBasket, Croma, 1mg, Tata CLiQ, Westside, Taj and Air India, best through the Tata Neu app, where NeuCoins are added on top.",
-    "Spend NeuCoins on the Tata Neu app or at Tata stores (1 NeuCoin = ₹1) before they expire.",
+    "Claim NeuCoins in the Tata Neu app after each statement (NeuCard section, 100 or more at a time, within 12 months), then spend them on the app or at Tata stores (1 NeuCoin = ₹1).",
     "If your Tata-brand spending is small, its fee is hard to earn back; see the verdict below."
    ],
    "forex": 0.035,
@@ -94,7 +94,9 @@
     "1% elsewhere; RuPay version also earns on UPI"
    ],
    "watch_out": [
-    "Only worth its fee with steady Tata-brand spending"
+    "Only worth its fee with steady Tata-brand spending",
+    "NeuCoins must be claimed in the Tata Neu app within 12 months of the statement (since 25 Nov 2026)",
+    "Monthly NeuCoin limits: 1,000 on groceries, 500 on UPI, 2,000 each on utilities, telecom and insurance"
    ]
   },
   {
@@ -104,7 +106,7 @@
    "owned_match": "amazon",
    "fee": 0,
    "waiver": 0,
-   "min_income": 300000,
+   "min_income": 360000,
    "rules": [
     {
      "label": "Amazon (with Prime; 3% without)",
@@ -113,13 +115,23 @@
      ],
      "rate": 0.05,
      "cap": null
+    },
+    {
+     "label": "Bills and recharges via Amazon Pay",
+     "tags": [
+      "utilities"
+     ],
+     "rate": 0.02,
+     "cap": null
     }
    ],
    "base": 0.01,
    "base_cap": null,
    "exclude": [
     "fuel",
-    "wallet"
+    "wallet",
+    "rent",
+    "intl"
    ],
    "notes": "Lifetime free. Unlimited cashback credited as Amazon Pay balance.",
    "reward_unit": "Cashback",
@@ -137,7 +149,9 @@
     "Lifetime free"
    ],
    "watch_out": [
-    "Cashback comes as Amazon Pay balance"
+    "Cashback comes as Amazon Pay balance",
+    "Nothing on fuel, rent, education, international spends or EMIs",
+    "Utility bills earn only when paid on Amazon"
    ]
   },
   {
@@ -147,7 +161,7 @@
    "owned_match": "platinum",
    "fee": 0,
    "waiver": 0,
-   "min_income": 200000,
+   "min_income": 240000,
    "rules": [],
    "base": 0.005,
    "base_cap": null,
@@ -249,21 +263,22 @@
       "online"
      ],
      "rate": 0.05,
-     "cap": 5000,
+     "cap": 2000,
      "group": "sbi"
     }
    ],
    "base": 0.01,
-   "base_cap": 5000,
-   "base_group": "sbi",
+   "base_cap": 2000,
+   "base_group": "sbi_offline",
    "exclude": [
     "fuel",
     "rent",
     "wallet",
     "utilities",
-    "insurance"
+    "insurance",
+    "irctc"
    ],
-   "notes": "Simple: 5% on almost any online purchase, ₹5,000 monthly cap on all cashback.",
+   "notes": "Simple: 5% on almost any online purchase, up to ₹2,000 a month, plus up to ₹2,000 a month at 1% offline.",
    "forex": 0.035,
    "features": [
     "5% on almost any online purchase",
@@ -271,8 +286,8 @@
     "Cashback credited automatically"
    ],
    "watch_out": [
-    "₹5,000 a month cap on all cashback",
-    "Nothing on rent, wallets, utilities, insurance, fuel",
+    "Cashback capped at ₹2,000 a month online and ₹2,000 offline (₹4,000 in all)",
+    "Nothing on rent, wallets, utilities, insurance, fuel, railways, education, jewellery, tolls, gaming or EMIs",
     "₹999 fee, waived at ₹2 lakh"
    ]
   },
@@ -280,7 +295,7 @@
    "id": "swiggy_hdfc",
    "name": "Swiggy HDFC Bank",
    "bank": "HDFC",
-   "owned_match": "swiggy",
+   "owned_match": "swiggy(?!.*(ornge|orange|blck|black))",
    "fee": 500,
    "waiver": 200000,
    "min_income": 180000,
@@ -314,7 +329,7 @@
     "rent",
     "wallet"
    ],
-   "notes": "Best if Swiggy is one of your biggest spends.",
+   "notes": "Being phased out: HDFC is moving holders to Swiggy Ornge or Swiggy BLCK. New applicants should look at those two.",
    "forex": 0.035,
    "features": [
     "10% on Swiggy (food, Instamart, Dineout)",
@@ -322,8 +337,123 @@
     "1% elsewhere"
    ],
    "watch_out": [
+    "Being phased out: without a choice from you, HDFC moves the card to Swiggy Ornge (5% on Swiggy, lifetime free)",
     "Caps of ₹1,500 a month per group"
    ]
+  },
+  {
+   "id": "swiggy_blck_hdfc",
+   "name": "Swiggy BLCK HDFC Bank",
+   "bank": "HDFC",
+   "owned_match": "swiggy.*(blck|black)",
+   "fee": 1000,
+   "waiver": 200000,
+   "min_income": 1200000,
+   "rules": [
+    {
+     "label": "Swiggy (food, Instamart, Dineout)",
+     "tags": [
+      "swiggy"
+     ],
+     "rate": 0.1,
+     "cap": 1500,
+     "group": "blck_swiggy"
+    },
+    {
+     "label": "Online shopping, travel sites and cabs (Amazon, Flipkart, Myntra, Ajio, Nykaa, BookMyShow, Netflix, Uber…)",
+     "tags": [
+      "amazon",
+      "flipkart",
+      "myntra",
+      "online_shopping",
+      "ott",
+      "bookmyshow",
+      "uber",
+      "travel_online"
+     ],
+     "rate": 0.05,
+     "cap": 1500,
+     "group": "blck_online"
+    }
+   ],
+   "base": 0.01,
+   "base_cap": 1000,
+   "exclude": [
+    "fuel",
+    "rent",
+    "wallet"
+   ],
+   "notes": "Replaces the older Swiggy card for frequent Swiggy users with a higher income.",
+   "forex": 0.035,
+   "features": [
+    "10% on Swiggy food, Instamart and Dineout (₹1,500 a month cap)",
+    "5% on popular online shopping, travel and cab brands (separate ₹1,500 cap)",
+    "1% elsewhere (₹1,000 a month cap)",
+    "3 months of Swiggy BLCK membership; first-year fee waived on ₹75,000 spent in 90 days"
+   ],
+   "watch_out": [
+    "Needs ₹1 lakh a month income",
+    "10% needs a Swiggy order of ₹249 or more",
+    "Nothing on fuel, rent, wallets, gift cards, education, government, jewellery, gaming or EMIs"
+   ],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "swiggy_ornge_hdfc",
+   "name": "Swiggy Ornge HDFC Bank",
+   "bank": "HDFC",
+   "owned_match": "swiggy.*(ornge|orange)",
+   "fee": 500,
+   "waiver": 150000,
+   "min_income": 240000,
+   "rules": [
+    {
+     "label": "Swiggy (food, Instamart, Dineout)",
+     "tags": [
+      "swiggy"
+     ],
+     "rate": 0.05,
+     "cap": 1500,
+     "group": "ornge"
+    },
+    {
+     "label": "Online shopping, travel sites and cabs (Amazon, Flipkart, Myntra, Ajio, Nykaa, BookMyShow, Netflix, Uber…)",
+     "tags": [
+      "amazon",
+      "flipkart",
+      "myntra",
+      "online_shopping",
+      "ott",
+      "bookmyshow",
+      "uber",
+      "travel_online"
+     ],
+     "rate": 0.05,
+     "cap": 1500,
+     "group": "ornge"
+    }
+   ],
+   "base": 0.01,
+   "base_cap": 1000,
+   "exclude": [
+    "fuel",
+    "rent",
+    "wallet"
+   ],
+   "notes": "Easier-to-get Swiggy card; HDFC moves older Swiggy cards to it free for life.",
+   "forex": 0.035,
+   "features": [
+    "5% on Swiggy and popular online shopping, travel and cab brands",
+    "1% elsewhere (₹1,000 a month cap)",
+    "12 months of Swiggy One membership",
+    "₹500 fee, waived at ₹1.5 lakh a year; free for life for some applicants"
+   ],
+   "watch_out": [
+    "One ₹1,500 a month cap covers Swiggy and online spends together",
+    "5% needs a transaction of ₹249 or more",
+    "Nothing on fuel, rent, wallets, gift cards, education, government, jewellery, gaming or EMIs"
+   ],
+   "added": "2026-12-27"
   },
   {
    "id": "airtel_axis",
@@ -351,14 +481,12 @@
      "cap": 250
     },
     {
-     "label": "Swiggy, Zomato, BigBasket",
+     "label": "Zomato (also Blinkit and District movies), as partner wallet credit",
      "tags": [
-      "swiggy",
-      "zomato",
-      "bigbasket"
+      "zomato"
      ],
      "rate": 0.1,
-     "cap": 500
+     "cap": 200
     }
    ],
    "base": 0.01,
@@ -366,17 +494,20 @@
    "exclude": [
     "fuel",
     "rent",
-    "wallet"
+    "wallet",
+    "insurance"
    ],
-   "notes": "Strong for bills and food delivery; utility cashback only when paid through Airtel Thanks.",
+   "notes": "Strong for Airtel and utility bills paid through Airtel Thanks, but the bill cashback limit depends on your other spending on the card.",
    "forex": 0.035,
    "features": [
     "25% on Airtel bills, 10% on electricity/gas/water via Airtel Thanks",
-    "10% on Swiggy, Zomato, BigBasket",
+    "10% back on Zomato, Blinkit and District movies as partner wallet credit (₹200 a month each)",
     "1% elsewhere"
    ],
    "watch_out": [
-    "Low monthly caps; utility cashback only through Airtel Thanks"
+    "Airtel cashback is limited to twice, and utility cashback to once, the 1% cashback earned on other spends that month: ₹250 on Airtel bills needs ₹12,500 of other spending, ₹250 on utilities needs ₹25,000",
+    "Zomato and Blinkit need a ₹499 order and the coupon; Swiggy and BigBasket now earn only 1%",
+    "Utility cashback only through Airtel Thanks; no lounge visits"
    ]
   },
   {
@@ -437,20 +568,21 @@
    "owned_match": "live\\s*\\+|live plus",
    "fee": 999,
    "waiver": 200000,
-   "min_income": 400000,
+   "min_income": 600000,
    "rules": [
     {
-     "label": "Dining, food delivery and groceries",
+     "label": "Dining, food delivery, groceries and utilities",
      "tags": [
       "dining",
       "grocery",
       "swiggy",
       "zomato",
       "quick_grocery",
-      "bigbasket"
+      "bigbasket",
+      "utilities"
      ],
      "rate": 0.1,
-     "cap": 1000
+     "cap": 1200
     }
    ],
    "base": 0.015,
@@ -458,16 +590,22 @@
    "exclude": [
     "fuel",
     "rent",
-    "wallet"
+    "wallet",
+    "insurance",
+    "intl"
    ],
    "notes": "Available in larger cities (Mumbai included).",
-   "forex": 0.035,
+   "forex": 0.0199,
    "features": [
-    "10% on dining, food delivery and groceries (₹1,000 a month cap)",
-    "1.5% on everything else, no cap"
+    "10% on dining, food delivery, groceries, utilities and most shopping (₹1,200 a month cap)",
+    "1.5% on most other spends, including Amazon, Flipkart and Myntra, no cap",
+    "1.99% forex markup",
+    "2 domestic and 1 international lounge visits a year"
    ],
    "watch_out": [
     "Only in larger cities",
+    "Amazon, Flipkart and Myntra earn 1.5%, not 10%",
+    "Nothing on international spends, insurance, education, government, fuel, rent or wallets",
     "₹999 fee, waived at ₹2 lakh"
    ]
   },
@@ -506,7 +644,9 @@
    ],
    "watch_out": [
     "Needs a higher income",
-    "₹1,499 fee, waived at ₹3 lakh"
+    "₹1,499 fee, waived at ₹3 lakh",
+    "NeuCoins must be claimed in the Tata Neu app within 12 months of the statement (since 25 Nov 2026)",
+    "Monthly NeuCoin limits: 2,000 on groceries, 500 on UPI, 2,000 each on utilities, telecom and insurance"
    ]
   },
   {
@@ -645,8 +785,8 @@
   },
   {
    "id": "hdfc-flipkart-dec26",
-   "title": "10% off on Flipkart with HDFC credit cards, up to ₹8,000",
-   "detail": "Minimum ₹4,990: up to ₹1,000 on full swipe, ₹1,500 on 6-month EMI, ₹2,000 on 9-month+ EMI; bigger EMI orders get more. Up to ₹8,000 per card.",
+   "title": "Up to 10% off on Flipkart with HDFC credit cards, up to ₹8,000",
+   "detail": "Minimum ₹4,990: 8% up to ₹1,000 on full swipe; 10% up to ₹1,500 on 6-month EMI, ₹2,000 on 9-month+ EMI. Fashion from ₹1,500, up to ₹750. Bigger orders get more, up to ₹8,000 per card.",
    "bank": "HDFC",
    "cards": [],
    "tags": [
@@ -751,19 +891,6 @@
    "url": "https://www.icici.bank.in/campaigns/bonanza/index"
   },
   {
-   "id": "axis-blinkit-emi-dec26",
-   "title": "5% off on Blinkit with Axis credit card EMI, up to ₹1,000",
-   "detail": "Minimum ₹4,999. Credit card EMI only.",
-   "bank": "AXIS",
-   "cards": [],
-   "tags": [
-    "quick_grocery"
-   ],
-   "start": "2026-12-21",
-   "end": "2026-12-31",
-   "url": "https://www.axis.bank.in/offers/blinkit-offers/5-percent-off-up-to-inr-1000-on-orders-of-inr-4999-and-above"
-  },
-  {
    "id": "axis-tatacliq-dec26",
    "title": "12% off on Tata CLiQ with Axis credit card EMI, up to ₹1,500",
    "detail": "Minimum ₹10,000. EMI only, one per card per month.",
@@ -832,20 +959,6 @@
    "url": "https://www.axis.bank.in/offers/cleartrip-offers/instant-discount-offers-on-cleartrip"
   },
   {
-   "id": "axis-mmt-intl-dec26",
-   "title": "MakeMyTrip international: 8% off flights (up to ₹7,500), 15% off hotels (up to ₹20,000)",
-   "detail": "Codes MMTAXIS and MMTAXISINT with Axis credit cards. Check the offer page before booking.",
-   "bank": "AXIS",
-   "cards": [],
-   "tags": [
-    "travel_online",
-    "intl"
-   ],
-   "start": "2026-12-21",
-   "end": "2026-12-30",
-   "url": "https://www.axis.bank.in/offers/makemytrip-offers/instant-discount-on-international-flights-and-hotels"
-  },
-  {
    "id": "icici-mmt-monday-dec26",
    "title": "10% off MakeMyTrip domestic flights on Mondays, up to ₹1,800",
    "detail": "Code FLYMON, minimum ₹5,000, ICICI credit card full swipe. International flights 10% up to ₹7,500 (MMTICICIINT).",
@@ -906,36 +1019,9 @@
    "tags": [
     "online_shopping"
    ],
-   "start": "2026-12-08",
+   "start": "2026-12-05",
    "end": "2026-12-31",
    "url": "https://www.hdfc.bank.in/ps/offers/reliance-digital-reliance-digital-everyday-emi-get-75-instant-discount-up-to-3000-with-easyemi-on-hdfc-bank-debitcredit-cards-1006401"
-  },
-  {
-   "id": "kotak-tatacliq-dec26",
-   "title": "12.5% off on Tata CLiQ Fashion with Kotak cards, up to ₹1,000",
-   "detail": "Minimum ₹3,000, code TCFKOTAK. Select Kotak credit cards.",
-   "bank": "KOTAK",
-   "cards": [],
-   "tags": [
-    "tata",
-    "online_shopping"
-   ],
-   "start": "2026-12-21",
-   "end": "2026-12-31",
-   "url": "https://www.kotak.bank.in/en/offers/offer-details/1234572284/tata-cliq.html"
-  },
-  {
-   "id": "axis-pepperfry-dec26",
-   "title": "5% off on Pepperfry, up to ₹11,000",
-   "detail": "Code PEPAD10K. Axis credit and debit cards.",
-   "bank": "AXIS",
-   "cards": [],
-   "tags": [
-    "online_shopping"
-   ],
-   "start": "2026-12-21",
-   "end": "2026-12-31",
-   "url": "https://www.axis.bank.in/offers/pepperfry-offers/5-percent-instant-discount-up-to-inr-11000"
   },
   {
    "id": "axis-dining-2027",
@@ -949,6 +1035,59 @@
    "start": "2026-12-21",
    "end": "2027-01-31",
    "url": "https://www.axis.bank.in/offers/dining-delights/up-to-inr-1000-off-on-the-axis-bank-dining-program"
+  },
+  {
+   "id": "kotak-nykaa-mar27",
+   "title": "10% off on Nykaa with Kotak credit cards, up to ₹500",
+   "detail": "Minimum ₹4,000. Nykaa Beauty, Nykaa Fashion and Nykaa Man.",
+   "bank": "KOTAK",
+   "cards": [],
+   "tags": [
+    "online_shopping"
+   ],
+   "start": "2026-12-26",
+   "end": "2027-03-31",
+   "url": "https://www.kotak.bank.in/en/offers/offer-details/1234592936/nykaa.html"
+  },
+  {
+   "id": "axis-emirates-feb27",
+   "title": "Up to ₹12,000 off Emirates flights from India",
+   "detail": "Code INAXIS1 on the Emirates website or app, with eligible Axis credit cards.",
+   "bank": "AXIS",
+   "cards": [],
+   "tags": [
+    "travel_online",
+    "intl"
+   ],
+   "start": "2026-12-26",
+   "end": "2027-02-03",
+   "url": "https://www.axis.bank.in/offers/emirates-offers/exclusive-savings-of-up-to-inr-12000-on-emirates-flights"
+  },
+  {
+   "id": "icici-ajioluxe-emi-mar27",
+   "title": "10% off on Ajio Luxe with ICICI credit card EMI, up to ₹2,000",
+   "detail": "Minimum ₹10,000. Credit card EMI only.",
+   "bank": "ICICI",
+   "cards": [],
+   "tags": [
+    "online_shopping"
+   ],
+   "start": "2026-09-01",
+   "end": "2027-03-31",
+   "url": "https://www.icici.bank.in/campaigns/bonanza/index"
+  },
+  {
+   "id": "icici-pepperfry-emi-mar27",
+   "title": "10% off on Pepperfry with ICICI credit card EMI, up to ₹4,000",
+   "detail": "Code ICICIEMI10, minimum ₹10,000. Credit card EMI only.",
+   "bank": "ICICI",
+   "cards": [],
+   "tags": [
+    "online_shopping"
+   ],
+   "start": "2026-10-01",
+   "end": "2027-03-31",
+   "url": "https://www.icici.bank.in/campaigns/bonanza/index"
   }
  ]
 }
