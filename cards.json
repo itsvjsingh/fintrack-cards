@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-08",
+ "as_of": "2026-12-26",
  "note": "Card terms used by FinTrack. Updated weekly; phones and the laptop pick up changes within a week without an app update.",
  "cards": [
   {
@@ -618,19 +618,6 @@
  ],
  "offers": [
   {
-   "id": "flipkart-buybuy-hdfc-2026",
-   "title": "10% off on Flipkart with HDFC credit cards",
-   "detail": "Flipkart Buy Buy sale, 5 to 15 Dec. Instant discount on HDFC Bank credit cards, including EasyEMI. Check the cap and minimum order on Flipkart's offer page before paying.",
-   "bank": "HDFC",
-   "cards": [],
-   "tags": [
-    "flipkart"
-   ],
-   "start": "2026-12-05",
-   "end": "2026-12-15",
-   "url": "https://www.flipkart.com/"
-  },
-  {
    "id": "sbi-amazon-dec26",
    "title": "10% off on Amazon with SBI cards (EMI only)",
    "detail": "Minimum ₹5,000; up to ₹1,000 per card (₹500 on home, kitchen and furniture), plus bonus discounts up to ₹6,000 on bigger orders. EMI purchases only. Not on Cashback SBI, Flipkart SBI or Paytm SBI cards.",
@@ -657,97 +644,311 @@
    "url": "https://www.sbicard.com/en/personal/offer/flipkart-nov26.page"
   },
   {
-   "id": "axis-mmt-intl-dec26",
-   "title": "20% off international flights and hotels on MakeMyTrip, up to ₹20,000",
-   "detail": "Axis Bank credit cards, on Wednesdays. Check the minimum booking and code on the offer page.",
-   "bank": "AXIS",
+   "id": "hdfc-flipkart-dec26",
+   "title": "10% off on Flipkart with HDFC credit cards, up to ₹8,000",
+   "detail": "Minimum ₹4,990: up to ₹1,000 on full swipe, ₹1,500 on 6-month EMI, ₹2,000 on 9-month+ EMI; bigger EMI orders get more. Up to ₹8,000 per card.",
+   "bank": "HDFC",
    "cards": [],
    "tags": [
-    "travel_online",
-    "intl"
+    "flipkart"
    ],
-   "start": "2026-12-08",
+   "start": "2026-12-05",
    "end": "2026-12-31",
-   "url": "https://www.axisbank.com/grab-deals"
+   "url": "https://www.hdfc.bank.in/ps/offers/flipkart-get-10-instant-discount-up-to-rs-8000-with-hdfc-bank-credit-cards-and-easyemi-on-credit-cards-1006378"
   },
   {
-   "id": "axis-airindia-dec26",
-   "title": "Extra ₹3,000 off on Air India",
-   "detail": "Axis Bank credit and debit cards. Check the minimum booking on the offer page.",
-   "bank": "AXIS",
+   "id": "hdfc-amazon-emi-dec26",
+   "title": "Up to ₹3,500 off on Amazon with HDFC EasyEMI",
+   "detail": "Minimum ₹15,000 for ₹1,000–1,500 off; ₹30,000 for ₹2,000–2,500; ₹50,000 for ₹3,000–3,500, by EMI tenure. EMI only.",
+   "bank": "HDFC",
    "cards": [],
    "tags": [
-    "travel_online"
+    "amazon"
    ],
-   "start": "2026-12-08",
+   "start": "2026-12-05",
    "end": "2026-12-31",
-   "url": "https://www.axisbank.com/grab-deals"
+   "url": "https://www.hdfc.bank.in/ps/offers/amazon-get-instant-discount-up-to-rs-3500-on-amazon-with-easyemi-on-hdfc-bank-credit-cards-1006379"
   },
   {
-   "id": "axis-cleartrip-dec26",
-   "title": "Instant discount on Cleartrip bookings",
-   "detail": "Axis Bank credit and debit cards. Amount and code on the offer page.",
+   "id": "icici-flipkart-emi-dec26",
+   "title": "Up to 10% off on Flipkart with ICICI credit card EMI",
+   "detail": "Minimum ₹7,490. Credit card EMI only.",
+   "bank": "ICICI",
+   "cards": [],
+   "tags": [
+    "flipkart"
+   ],
+   "start": "2026-12-02",
+   "end": "2026-12-31",
+   "url": "https://www.icici.bank.in/campaigns/bonanza/index"
+  },
+  {
+   "id": "icici-swiggy-apay-dec26",
+   "title": "7.5% off on Swiggy food, up to ₹300",
+   "detail": "Minimum order ₹599. Amazon Pay ICICI credit cards only.",
+   "bank": "ICICI",
+   "cards": [
+    "icici_amazon_pay"
+   ],
+   "tags": [
+    "swiggy",
+    "dining"
+   ],
+   "start": "2026-12-01",
+   "end": "2026-12-31",
+   "url": "https://www.icici.bank.in/campaigns/bonanza/index"
+  },
+  {
+   "id": "axis-amazon-emi-dec26",
+   "title": "10% off on Amazon with Axis credit card EMI, up to ₹1,250",
+   "detail": "Credit card EMI only. Not on corporate cards.",
    "bank": "AXIS",
    "cards": [],
    "tags": [
-    "travel_online"
+    "amazon"
    ],
-   "start": "2026-12-08",
+   "start": "2026-12-21",
    "end": "2026-12-31",
-   "url": "https://www.axisbank.com/grab-deals"
+   "url": "https://www.axis.bank.in/offers/amazon-offers/10-percent-instant-discount-up-to-inr-1250"
+  },
+  {
+   "id": "hdfc-zepto-emi-dec26",
+   "title": "5% off on Zepto with HDFC EasyEMI, up to ₹4,000",
+   "detail": "Minimum ₹3,000. Credit card EMI only.",
+   "bank": "HDFC",
+   "cards": [],
+   "tags": [
+    "quick_grocery"
+   ],
+   "start": "2026-12-05",
+   "end": "2026-12-31",
+   "url": "https://www.hdfc.bank.in/ps/offers/zepto-get-5-instant-discount-up-to-rs-4000-on-orders-above-rs-3000-with-easyemi-on-hdfc-bank-credit-cards-1006385"
+  },
+  {
+   "id": "icici-zepto-emi-dec26",
+   "title": "5% off on Zepto with ICICI credit card EMI, up to ₹4,000",
+   "detail": "Minimum ₹3,000. Credit card EMI only.",
+   "bank": "ICICI",
+   "cards": [],
+   "tags": [
+    "quick_grocery"
+   ],
+   "start": "2026-10-03",
+   "end": "2026-12-31",
+   "url": "https://www.icici.bank.in/campaigns/bonanza/index"
+  },
+  {
+   "id": "icici-blinkit-dec26",
+   "title": "Up to ₹1,000 off on Blinkit with ICICI credit cards",
+   "detail": "Select categories and items. Full swipe or EMI.",
+   "bank": "ICICI",
+   "cards": [],
+   "tags": [
+    "quick_grocery"
+   ],
+   "start": "2026-10-01",
+   "end": "2026-12-31",
+   "url": "https://www.icici.bank.in/campaigns/bonanza/index"
+  },
+  {
+   "id": "axis-blinkit-emi-dec26",
+   "title": "5% off on Blinkit with Axis credit card EMI, up to ₹1,000",
+   "detail": "Minimum ₹4,999. Credit card EMI only.",
+   "bank": "AXIS",
+   "cards": [],
+   "tags": [
+    "quick_grocery"
+   ],
+   "start": "2026-12-21",
+   "end": "2026-12-31",
+   "url": "https://www.axis.bank.in/offers/blinkit-offers/5-percent-off-up-to-inr-1000-on-orders-of-inr-4999-and-above"
   },
   {
    "id": "axis-tatacliq-dec26",
-   "title": "12% off on Tata CLiQ, up to ₹1,500",
-   "detail": "Axis Bank credit card EMI purchases.",
+   "title": "12% off on Tata CLiQ with Axis credit card EMI, up to ₹1,500",
+   "detail": "Minimum ₹10,000. EMI only, one per card per month.",
    "bank": "AXIS",
    "cards": [],
    "tags": [
     "tata",
     "online_shopping"
    ],
-   "start": "2026-12-08",
+   "start": "2026-12-21",
    "end": "2026-12-31",
-   "url": "https://www.axisbank.com/grab-deals"
+   "url": "https://www.axis.bank.in/offers/tata-cliq-offers/12-percent-instant-discount-up-to-inr-1500"
   },
   {
-   "id": "axis-ajio-2027",
+   "id": "axis-ajio-dec26",
    "title": "Flat 20% off on Ajio orders above ₹999",
-   "detail": "Axis Bank credit and debit cards.",
+   "detail": "All Axis credit and debit cards, coupon through the Axis link.",
    "bank": "AXIS",
    "cards": [],
    "tags": [
     "online_shopping"
    ],
+   "start": "2026-12-21",
+   "end": "2026-12-31",
+   "url": "https://www.axis.bank.in/offers/ajio-offers/flat-20-percent-off-on-orders-above-inr-999"
+  },
+  {
+   "id": "hdfc-airindia-emi-dec26",
+   "title": "12% off on Air India flights with HDFC EasyEMI, up to ₹10,000",
+   "detail": "Code HDFCEMI. Domestic up to ₹2,000 (minimum ₹5,000); international up to ₹10,000 (minimum ₹25,000). 6-month EMI or longer.",
+   "bank": "HDFC",
+   "cards": [],
+   "tags": [
+    "travel_online",
+    "intl"
+   ],
+   "start": "2026-12-05",
+   "end": "2026-12-31",
+   "url": "https://www.hdfc.bank.in/ps/offers/air-india-get-12-instant-discount-up-to-rs-10000-instant-discount-on-flights-with-easyemi-on-hdfc-bank-credit-cards-1006386"
+  },
+  {
+   "id": "axis-airindia-dec26",
+   "title": "Air India: ₹3,000 off business, ₹1,000 off international, ₹300 off domestic",
+   "detail": "Code ADNAIR. Axis credit and debit cards.",
+   "bank": "AXIS",
+   "cards": [],
+   "tags": [
+    "travel_online",
+    "intl"
+   ],
+   "start": "2026-12-21",
+   "end": "2026-12-31",
+   "url": "https://www.axis.bank.in/offers/air-india-offers/aditional-discount-of-inr-3000"
+  },
+  {
+   "id": "axis-cleartrip-dec26",
+   "title": "Up to ₹700 off Cleartrip domestic flights",
+   "detail": "Code CTADNAIR; also hotel, bus and train discounts. Axis credit and debit cards.",
+   "bank": "AXIS",
+   "cards": [],
+   "tags": [
+    "travel_online"
+   ],
+   "start": "2026-12-21",
+   "end": "2026-12-31",
+   "url": "https://www.axis.bank.in/offers/cleartrip-offers/instant-discount-offers-on-cleartrip"
+  },
+  {
+   "id": "axis-mmt-intl-dec26",
+   "title": "MakeMyTrip international: 8% off flights (up to ₹7,500), 15% off hotels (up to ₹20,000)",
+   "detail": "Codes MMTAXIS and MMTAXISINT with Axis credit cards. Check the offer page before booking.",
+   "bank": "AXIS",
+   "cards": [],
+   "tags": [
+    "travel_online",
+    "intl"
+   ],
+   "start": "2026-12-21",
+   "end": "2026-12-30",
+   "url": "https://www.axis.bank.in/offers/makemytrip-offers/instant-discount-on-international-flights-and-hotels"
+  },
+  {
+   "id": "icici-mmt-monday-dec26",
+   "title": "10% off MakeMyTrip domestic flights on Mondays, up to ₹1,800",
+   "detail": "Code FLYMON, minimum ₹5,000, ICICI credit card full swipe. International flights 10% up to ₹7,500 (MMTICICIINT).",
+   "bank": "ICICI",
+   "cards": [],
+   "tags": [
+    "travel_online"
+   ],
+   "start": "2026-10-01",
+   "end": "2026-12-31",
+   "url": "https://www.icici.bank.in/campaigns/bonanza/index"
+  },
+  {
+   "id": "hdfc-ixigo-emi-dec26",
+   "title": "Up to ₹7,500 off on ixigo flights with HDFC EasyEMI",
+   "detail": "Code HDFCEMI6. Domestic from ₹3,000: ₹300–2,000 off; international from ₹7,500: ₹1,000–7,500 off.",
+   "bank": "HDFC",
+   "cards": [],
+   "tags": [
+    "travel_online"
+   ],
+   "start": "2026-12-05",
+   "end": "2026-12-31",
+   "url": "https://www.hdfc.bank.in/ps/offers/ixigo-get-up-to-rs-7500-instant-discount-on-flights-through-easyemi-on-hdfc-bank-credit-cards-1006388"
+  },
+  {
+   "id": "hdfc-goibibo-emi-dec26",
+   "title": "Up to ₹9,000 off on Goibibo flights with HDFC credit card EMI",
+   "detail": "Code HDFCEMI. Domestic 12% up to ₹2,000 (minimum ₹5,000); international 10% up to ₹7,500 (minimum ₹10,000).",
+   "bank": "HDFC",
+   "cards": [],
+   "tags": [
+    "travel_online"
+   ],
+   "start": "2026-12-05",
+   "end": "2026-12-31",
+   "url": "https://www.hdfc.bank.in/ps/offers/goibibo-get-up-to-inr-9000-instant-discount-on-flights-using-hdfc-bank-credit-card-emi-transaction-1005868"
+  },
+  {
+   "id": "icici-easemytrip-emi-dec26",
+   "title": "Up to ₹10,000 off on EaseMyTrip with ICICI credit card EMI",
+   "detail": "Code ICICIEMI. Domestic flights and hotels from ₹5,000; international up to ₹15,000 from ₹10,000.",
+   "bank": "ICICI",
+   "cards": [],
+   "tags": [
+    "travel_online"
+   ],
+   "start": "2026-10-01",
+   "end": "2026-12-31",
+   "url": "https://www.icici.bank.in/campaigns/bonanza/index"
+  },
+  {
+   "id": "hdfc-reliance-digital-dec26",
+   "title": "7.5% off at Reliance Digital with HDFC EasyEMI, up to ₹3,000",
+   "detail": "Minimum ₹15,000. In store and online.",
+   "bank": "HDFC",
+   "cards": [],
+   "tags": [
+    "online_shopping"
+   ],
    "start": "2026-12-08",
-   "end": "2027-07-31",
-   "url": "https://www.axisbank.com/grab-deals"
+   "end": "2026-12-31",
+   "url": "https://www.hdfc.bank.in/ps/offers/reliance-digital-reliance-digital-everyday-emi-get-75-instant-discount-up-to-3000-with-easyemi-on-hdfc-bank-debitcredit-cards-1006401"
+  },
+  {
+   "id": "kotak-tatacliq-dec26",
+   "title": "12.5% off on Tata CLiQ Fashion with Kotak cards, up to ₹1,000",
+   "detail": "Minimum ₹3,000, code TCFKOTAK. Select Kotak credit cards.",
+   "bank": "KOTAK",
+   "cards": [],
+   "tags": [
+    "tata",
+    "online_shopping"
+   ],
+   "start": "2026-12-21",
+   "end": "2026-12-31",
+   "url": "https://www.kotak.bank.in/en/offers/offer-details/1234572284/tata-cliq.html"
   },
   {
    "id": "axis-pepperfry-dec26",
    "title": "5% off on Pepperfry, up to ₹11,000",
-   "detail": "Axis Bank credit and debit cards.",
+   "detail": "Code PEPAD10K. Axis credit and debit cards.",
    "bank": "AXIS",
    "cards": [],
    "tags": [
     "online_shopping"
    ],
-   "start": "2026-12-08",
+   "start": "2026-12-21",
    "end": "2026-12-31",
-   "url": "https://www.axisbank.com/grab-deals"
+   "url": "https://www.axis.bank.in/offers/pepperfry-offers/5-percent-instant-discount-up-to-inr-11000"
   },
   {
    "id": "axis-dining-2027",
    "title": "Up to ₹1,000 off at restaurants (Axis Dining Delights)",
-   "detail": "Booked through EazyDiner at 10,000+ restaurants, with Axis Bank credit and debit cards.",
+   "detail": "Booked through EazyDiner at 10,000+ restaurants, with eligible Axis credit and debit cards.",
    "bank": "AXIS",
    "cards": [],
    "tags": [
     "dining"
    ],
-   "start": "2026-12-08",
-   "end": "2027-03-31",
-   "url": "https://www.axisbank.com/grab-deals"
+   "start": "2026-12-21",
+   "end": "2027-01-31",
+   "url": "https://www.axis.bank.in/offers/dining-delights/up-to-inr-1000-off-on-the-axis-bank-dining-program"
   }
  ]
 }
