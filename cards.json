@@ -245,7 +245,8 @@
     "1% elsewhere, credited automatically"
    ],
    "watch_out": [
-    "Nothing on fuel, rent, wallets, utilities, insurance, EMIs"
+    "Nothing on fuel, rent, wallets, utilities, insurance, EMIs",
+    "4% on Swiggy is for food delivery only, not Instamart"
    ]
   },
   {
@@ -680,7 +681,9 @@
    "exclude": [
     "fuel",
     "rent",
-    "wallet"
+    "wallet",
+    "utilities",
+    "insurance"
    ],
    "notes": "Lifetime free travel card with no forex markup; rewards are Scapia coins used on travel bookings.",
    "forex": 0.0,
@@ -690,7 +693,8 @@
     "Lifetime free"
    ],
    "watch_out": [
-    "Coins are only usable on travel bookings in the Scapia app"
+    "Coins are only usable on travel bookings in the Scapia app",
+    "Nothing on utility, telecom and insurance bills, education, gift cards, fuel, rent, wallets or EMIs"
    ]
   },
   {
@@ -755,7 +759,8 @@
    ],
    "watch_out": [
     "Points can only be spent on IRCTC train tickets",
-    "SBI's fee table lists no spend-based waiver of the ₹500 renewal fee"
+    "SBI's fee table lists no spend-based waiver of the ₹500 renewal fee",
+    "1% fee on any single transport payment above ₹30,000 (since 1 Dec 2026)"
    ]
   }
  ],
@@ -798,6 +803,26 @@
    "start": "2026-12-05",
    "end": "2026-12-31",
    "url": "https://www.hdfc.bank.in/ps/offers/flipkart-get-10-instant-discount-up-to-rs-8000-with-hdfc-bank-credit-cards-and-easyemi-on-credit-cards-1006378"
+  },
+  {
+   "id": "hdfc-flipkart-voucher-jan27",
+   "title": "5% off Flipkart gift vouchers on HDFC SmartBuy",
+   "detail": "Full payment, no EMI: buy the e-voucher through HDFC SmartBuy, then use it on Flipkart. SmartBuy limits apply. Not on Infinia, Diners or Regalia cards.",
+   "bank": "HDFC",
+   "cards": [
+    "hdfc_millennia",
+    "swiggy_hdfc",
+    "swiggy_blck_hdfc",
+    "swiggy_ornge_hdfc",
+    "hdfc_tataneu_plus",
+    "hdfc_tataneu_infinity"
+   ],
+   "tags": [
+    "flipkart"
+   ],
+   "start": "2026-12-10",
+   "end": "2027-01-31",
+   "url": "https://www.hdfc.bank.in/ps/offers/flipkart-flat-5-instant-discount-914006"
   },
   {
    "id": "hdfc-amazon-emi-dec26",
@@ -868,32 +893,6 @@
    "url": "https://www.axis.bank.in/offers/amazon-offers/10-percent-instant-discount-up-to-inr-1250"
   },
   {
-   "id": "hdfc-zepto-emi-dec26",
-   "title": "5% off on Zepto with HDFC EasyEMI, up to ₹4,000",
-   "detail": "Minimum ₹3,000. Credit card EMI only.",
-   "bank": "HDFC",
-   "cards": [],
-   "tags": [
-    "quick_grocery"
-   ],
-   "start": "2026-12-05",
-   "end": "2026-12-31",
-   "url": "https://www.hdfc.bank.in/ps/offers/zepto-get-5-instant-discount-up-to-rs-4000-on-orders-above-rs-3000-with-easyemi-on-hdfc-bank-credit-cards-1006385"
-  },
-  {
-   "id": "icici-zepto-emi-dec26",
-   "title": "5% off on Zepto with ICICI credit card EMI, up to ₹4,000",
-   "detail": "Minimum ₹3,000. Credit card EMI only.",
-   "bank": "ICICI",
-   "cards": [],
-   "tags": [
-    "quick_grocery"
-   ],
-   "start": "2026-10-03",
-   "end": "2026-12-31",
-   "url": "https://www.icici.bank.in/campaigns/bonanza/index"
-  },
-  {
    "id": "icici-blinkit-dec26",
    "title": "Up to ₹1,000 off on Blinkit with ICICI credit cards",
    "detail": "Select categories and items. Full swipe or EMI.",
@@ -907,18 +906,30 @@
    "url": "https://www.icici.bank.in/campaigns/bonanza/index"
   },
   {
-   "id": "axis-tatacliq-dec26",
-   "title": "12% off on Tata CLiQ with Axis credit card EMI, up to ₹1,500",
-   "detail": "Minimum ₹10,000. EMI only, one per card per month.",
-   "bank": "AXIS",
+   "id": "sbi-spencers-jan27",
+   "title": "5% off at Spencer's stores with SBI cards, up to ₹250",
+   "detail": "Minimum ₹2,000, once per card, in store. Not on Cashback SBI, Paytm SBI, Eternal or corporate cards, or RuPay UPI payments.",
+   "bank": "SBI",
    "cards": [],
    "tags": [
-    "tata",
-    "online_shopping"
+    "grocery"
    ],
-   "start": "2026-12-21",
-   "end": "2026-12-31",
-   "url": "https://www.axis.bank.in/offers/tata-cliq-offers/12-percent-instant-discount-up-to-inr-1500"
+   "start": "2026-12-19",
+   "end": "2027-01-03",
+   "url": "https://www.sbicard.com/en/personal/offer/Spencers-21dec26.page"
+  },
+  {
+   "id": "sbi-lulu-jan27",
+   "title": "5% off at Lulu Hypermarket with SBI cards, up to ₹5,000 (7.5% on EMI)",
+   "detail": "Minimum ₹7,499, in store. Full swipe up to ₹5,000, EMI up to ₹7,000, by bill size; once each. Not on Cashback SBI, Paytm SBI, Eternal or corporate cards, or RuPay UPI payments.",
+   "bank": "SBI",
+   "cards": [],
+   "tags": [
+    "grocery"
+   ],
+   "start": "2026-12-19",
+   "end": "2027-01-03",
+   "url": "https://www.sbicard.com/en/personal/offer/Lulu-Hypermarket-21dec26.page"
   },
   {
    "id": "axis-ajio-dec26",
@@ -946,6 +957,26 @@
    "start": "2026-12-05",
    "end": "2026-12-31",
    "url": "https://www.hdfc.bank.in/ps/offers/air-india-get-12-instant-discount-up-to-rs-10000-instant-discount-on-flights-with-easyemi-on-hdfc-bank-credit-cards-1006386"
+  },
+  {
+   "id": "hdfc-airindia-voucher-jan27",
+   "title": "5.5% off Air India gift vouchers on HDFC SmartBuy",
+   "detail": "Full payment, no EMI: buy the e-voucher through HDFC SmartBuy. SmartBuy limits apply. Not on Infinia, Diners or Regalia cards.",
+   "bank": "HDFC",
+   "cards": [
+    "hdfc_millennia",
+    "swiggy_hdfc",
+    "swiggy_blck_hdfc",
+    "swiggy_ornge_hdfc",
+    "hdfc_tataneu_plus",
+    "hdfc_tataneu_infinity"
+   ],
+   "tags": [
+    "travel_online"
+   ],
+   "start": "2026-12-10",
+   "end": "2027-01-31",
+   "url": "https://www.hdfc.bank.in/ps/offers/air-india-flat-55-instant-discount-1007305"
   },
   {
    "id": "axis-airindia-dec26",
@@ -988,43 +1019,23 @@
    "url": "https://www.icici.bank.in/campaigns/bonanza/index"
   },
   {
-   "id": "hdfc-goibibo-emi-dec26",
-   "title": "Up to ₹9,000 off on Goibibo flights with HDFC credit card EMI",
-   "detail": "Code HDFCEMI. Domestic 12% up to ₹2,000 (minimum ₹5,000); international 10% up to ₹7,500 (minimum ₹10,000).",
+   "id": "hdfc-ixigo-voucher-jan27",
+   "title": "7.5% off ixigo gift vouchers on HDFC SmartBuy",
+   "detail": "Full payment, no EMI: buy the e-voucher through HDFC SmartBuy. SmartBuy limits apply. Not on Infinia, Diners or Regalia cards.",
    "bank": "HDFC",
-   "cards": [],
+   "cards": [
+    "hdfc_millennia",
+    "swiggy_hdfc",
+    "swiggy_blck_hdfc",
+    "swiggy_ornge_hdfc",
+    "hdfc_tataneu_infinity"
+   ],
    "tags": [
     "travel_online"
    ],
-   "start": "2026-12-05",
-   "end": "2026-12-31",
-   "url": "https://www.hdfc.bank.in/ps/offers/goibibo-get-up-to-inr-9000-instant-discount-on-flights-using-hdfc-bank-credit-card-emi-transaction-1005868"
-  },
-  {
-   "id": "icici-easemytrip-emi-dec26",
-   "title": "Up to ₹10,000 off on EaseMyTrip with ICICI credit card EMI",
-   "detail": "Code ICICIEMI. Domestic flights and hotels from ₹5,000; international up to ₹15,000 from ₹10,000.",
-   "bank": "ICICI",
-   "cards": [],
-   "tags": [
-    "travel_online"
-   ],
-   "start": "2026-10-01",
-   "end": "2026-12-31",
-   "url": "https://www.icici.bank.in/campaigns/bonanza/index"
-  },
-  {
-   "id": "hdfc-reliance-digital-dec26",
-   "title": "7.5% off at Reliance Digital with HDFC EasyEMI, up to ₹3,000",
-   "detail": "Minimum ₹15,000. In store and online.",
-   "bank": "HDFC",
-   "cards": [],
-   "tags": [
-    "online_shopping"
-   ],
-   "start": "2026-12-05",
-   "end": "2026-12-31",
-   "url": "https://www.hdfc.bank.in/ps/offers/reliance-digital-reliance-digital-everyday-emi-get-75-instant-discount-up-to-3000-with-easyemi-on-hdfc-bank-debitcredit-cards-1006401"
+   "start": "2026-12-10",
+   "end": "2027-01-31",
+   "url": "https://www.hdfc.bank.in/ps/offers/ixigo-flat-75-instant-discount-911956"
   },
   {
    "id": "axis-dining-2027",
@@ -1038,6 +1049,19 @@
    "start": "2026-12-21",
    "end": "2027-01-31",
    "url": "https://www.axis.bank.in/offers/dining-delights/up-to-inr-1000-off-on-the-axis-bank-dining-program"
+  },
+  {
+   "id": "sbi-vijaysales-jan27",
+   "title": "5% off at Vijay Sales with SBI card EMI, up to ₹15,000",
+   "detail": "Minimum ₹25,000, EMI of 6 months or more, in store and online; the discount grows with the bill. Not on Cashback SBI, Flipkart SBI, Paytm SBI or corporate cards.",
+   "bank": "SBI",
+   "cards": [],
+   "tags": [
+    "online_shopping"
+   ],
+   "start": "2026-12-12",
+   "end": "2027-01-04",
+   "url": "https://www.sbicard.com/en/personal/offer/Vijay-Sales-dec26.page"
   },
   {
    "id": "kotak-nykaa-mar27",
