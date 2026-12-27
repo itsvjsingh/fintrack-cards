@@ -730,7 +730,7 @@
    "bank": "SBI",
    "owned_match": "irctc",
    "fee": 500,
-   "waiver": 300000,
+   "waiver": 0,
    "min_income": 240000,
    "rules": [
     {
