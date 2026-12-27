@@ -738,7 +738,7 @@
      "cap": null
     }
    ],
-   "base": 0.0025,
+   "base": 0.008,
    "base_cap": null,
    "exclude": [
     "fuel",
@@ -749,10 +749,13 @@
    "forex": 0.035,
    "features": [
     "Up to 10% back on AC train tickets booked on IRCTC",
-    "IRCTC transaction fee waived"
+    "IRCTC transaction fee waived",
+    "1 point (₹1 on IRCTC tickets) per ₹125 on other spends, about 0.8%",
+    "500 points when you pay the yearly renewal fee"
    ],
    "watch_out": [
-    "Little value outside IRCTC"
+    "Points can only be spent on IRCTC train tickets",
+    "SBI's fee table lists no spend-based waiver of the ₹500 renewal fee"
    ]
   }
  ],
@@ -808,6 +811,19 @@
    "start": "2026-12-05",
    "end": "2026-12-31",
    "url": "https://www.hdfc.bank.in/ps/offers/amazon-get-instant-discount-up-to-rs-3500-on-amazon-with-easyemi-on-hdfc-bank-credit-cards-1006379"
+  },
+  {
+   "id": "axis-flipkart-emi-dec26",
+   "title": "10% off on Flipkart with Axis credit card EMI, up to ₹1,000",
+   "detail": "Minimum ₹4,990: up to ₹500 on 3-month, ₹750 on 6-month, ₹1,000 on 9-month+ EMI; bonus up to ₹3,750 on bigger orders. EMI only, not Grocery or Minutes. Flipkart Axis card included; not corporate cards.",
+   "bank": "AXIS",
+   "cards": [],
+   "tags": [
+    "flipkart"
+   ],
+   "start": "2026-12-11",
+   "end": "2026-12-31",
+   "url": "https://www.axis.bank.in/offers/flipkart-offers/10-percent-instant-discount-up-to-inr-1000"
   },
   {
    "id": "icici-flipkart-emi-dec26",
@@ -970,19 +986,6 @@
    "start": "2026-10-01",
    "end": "2026-12-31",
    "url": "https://www.icici.bank.in/campaigns/bonanza/index"
-  },
-  {
-   "id": "hdfc-ixigo-emi-dec26",
-   "title": "Up to ₹7,500 off on ixigo flights with HDFC EasyEMI",
-   "detail": "Code HDFCEMI6. Domestic from ₹3,000: ₹300–2,000 off; international from ₹7,500: ₹1,000–7,500 off.",
-   "bank": "HDFC",
-   "cards": [],
-   "tags": [
-    "travel_online"
-   ],
-   "start": "2026-12-05",
-   "end": "2026-12-31",
-   "url": "https://www.hdfc.bank.in/ps/offers/ixigo-get-up-to-rs-7500-instant-discount-on-flights-through-easyemi-on-hdfc-bank-credit-cards-1006388"
   },
   {
    "id": "hdfc-goibibo-emi-dec26",
