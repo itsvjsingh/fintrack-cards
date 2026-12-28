@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-27",
+ "as_of": "2026-12-28",
  "note": "Card terms used by FinTrack. Updated weekly; phones and the laptop pick up changes within a week without an app update.",
  "cards": [
   {
@@ -825,6 +825,44 @@
    "url": "https://www.hdfc.bank.in/ps/offers/flipkart-flat-5-instant-discount-914006"
   },
   {
+   "id": "hdfc-pvr-voucher-jan27",
+   "title": "17.5% off PVR gift vouchers on HDFC SmartBuy",
+   "detail": "Buy the PVR e-voucher through HDFC SmartBuy, then use it for tickets. SmartBuy limits apply. Not on Infinia, Diners or Regalia cards.",
+   "bank": "HDFC",
+   "cards": [
+    "hdfc_millennia",
+    "swiggy_hdfc",
+    "swiggy_blck_hdfc",
+    "swiggy_ornge_hdfc",
+    "hdfc_tataneu_plus",
+    "hdfc_tataneu_infinity"
+   ],
+   "tags": [
+    "pvr"
+   ],
+   "start": "2026-12-10",
+   "end": "2027-01-31",
+   "url": "https://www.hdfc.bank.in/ps/offers/pvr-flat-175-instant-discount-912306"
+  },
+  {
+   "id": "hdfc-myntra-smartbuy-jun27",
+   "title": "5% cashback on Myntra through HDFC SmartBuy",
+   "detail": "Start from the Shop section of HDFC SmartBuy, then buy on Myntra. SmartBuy limits apply. Not on Infinia, Diners, Regalia or Tata Neu cards.",
+   "bank": "HDFC",
+   "cards": [
+    "hdfc_millennia",
+    "swiggy_hdfc",
+    "swiggy_blck_hdfc",
+    "swiggy_ornge_hdfc"
+   ],
+   "tags": [
+    "myntra"
+   ],
+   "start": "2026-11-02",
+   "end": "2027-06-30",
+   "url": "https://www.hdfc.bank.in/ps/offers/myntra-5-cashback-on-myntra-purchase-912687"
+  },
+  {
    "id": "hdfc-amazon-emi-dec26",
    "title": "Up to ₹3,500 off on Amazon with HDFC EasyEMI",
    "detail": "Minimum ₹15,000 for ₹1,000–1,500 off; ₹30,000 for ₹2,000–2,500; ₹50,000 for ₹3,000–3,500, by EMI tenure. EMI only.",
@@ -849,19 +887,6 @@
    "start": "2026-12-11",
    "end": "2026-12-31",
    "url": "https://www.axis.bank.in/offers/flipkart-offers/10-percent-instant-discount-up-to-inr-1000"
-  },
-  {
-   "id": "icici-flipkart-emi-dec26",
-   "title": "Up to 10% off on Flipkart with ICICI credit card EMI",
-   "detail": "Minimum ₹7,490. Credit card EMI only.",
-   "bank": "ICICI",
-   "cards": [],
-   "tags": [
-    "flipkart"
-   ],
-   "start": "2026-12-02",
-   "end": "2026-12-31",
-   "url": "https://www.icici.bank.in/campaigns/bonanza/index"
   },
   {
    "id": "icici-swiggy-apay-dec26",
@@ -945,18 +970,58 @@
    "url": "https://www.axis.bank.in/offers/ajio-offers/flat-20-percent-off-on-orders-above-inr-999"
   },
   {
-   "id": "hdfc-airindia-emi-dec26",
-   "title": "12% off on Air India flights with HDFC EasyEMI, up to ₹10,000",
-   "detail": "Code HDFCEMI. Domestic up to ₹2,000 (minimum ₹5,000); international up to ₹10,000 (minimum ₹25,000). 6-month EMI or longer.",
+   "id": "hdfc-mmt-voucher-jan27",
+   "title": "12.5% off MakeMyTrip holiday gift vouchers on HDFC SmartBuy",
+   "detail": "Buy the MakeMyTrip Holiday e-voucher through HDFC SmartBuy. SmartBuy limits apply. Not on Infinia, Diners, Regalia or Tata Neu cards.",
    "bank": "HDFC",
-   "cards": [],
-   "tags": [
-    "travel_online",
-    "intl"
+   "cards": [
+    "hdfc_millennia",
+    "swiggy_hdfc",
+    "swiggy_blck_hdfc",
+    "swiggy_ornge_hdfc"
    ],
-   "start": "2026-12-05",
-   "end": "2026-12-31",
-   "url": "https://www.hdfc.bank.in/ps/offers/air-india-get-12-instant-discount-up-to-rs-10000-instant-discount-on-flights-with-easyemi-on-hdfc-bank-credit-cards-1006386"
+   "tags": [
+    "travel_online"
+   ],
+   "start": "2026-12-10",
+   "end": "2027-01-31",
+   "url": "https://www.hdfc.bank.in/ps/offers/make-my-trip-flat-125-instant-discount-914788"
+  },
+  {
+   "id": "hdfc-smartbuy-flights-jun27",
+   "title": "5% cashback on flights booked through HDFC SmartBuy",
+   "detail": "Compare & Fly on SmartBuy: Cleartrip, Goibibo, Yatra and EaseMyTrip. SmartBuy limits apply. Not on Infinia, Diners, Regalia or Tata Neu cards.",
+   "bank": "HDFC",
+   "cards": [
+    "hdfc_millennia",
+    "swiggy_hdfc",
+    "swiggy_blck_hdfc",
+    "swiggy_ornge_hdfc"
+   ],
+   "tags": [
+    "travel_online"
+   ],
+   "start": "2026-11-02",
+   "end": "2027-06-30",
+   "url": "https://www.hdfc.bank.in/ps/offers/cleartrip-5-cashback-on-flight-booking-912632"
+  },
+  {
+   "id": "hdfc-smartbuy-hotels-jun27",
+   "title": "5% cashback on hotels booked through HDFC SmartBuy",
+   "detail": "Compare & Stay on SmartBuy: MakeMyTrip, Cleartrip and Yatra. SmartBuy limits apply. Not on Infinia, Diners, Regalia or Tata Neu cards.",
+   "bank": "HDFC",
+   "cards": [
+    "hdfc_millennia",
+    "swiggy_hdfc",
+    "swiggy_blck_hdfc",
+    "swiggy_ornge_hdfc"
+   ],
+   "tags": [
+    "travel_online"
+   ],
+   "start": "2026-11-02",
+   "end": "2027-06-30",
+   "url": "https://www.hdfc.bank.in/ps/offers/make-my-trip-5-cashback-on-hotel-booking-912657"
   },
   {
    "id": "hdfc-airindia-voucher-jan27",
@@ -977,46 +1042,6 @@
    "start": "2026-12-10",
    "end": "2027-01-31",
    "url": "https://www.hdfc.bank.in/ps/offers/air-india-flat-55-instant-discount-1007305"
-  },
-  {
-   "id": "axis-airindia-dec26",
-   "title": "Air India: ₹3,000 off business, ₹1,000 off international, ₹300 off domestic",
-   "detail": "Code ADNAIR. Axis credit and debit cards.",
-   "bank": "AXIS",
-   "cards": [],
-   "tags": [
-    "travel_online",
-    "intl"
-   ],
-   "start": "2026-12-21",
-   "end": "2026-12-31",
-   "url": "https://www.axis.bank.in/offers/air-india-offers/aditional-discount-of-inr-3000"
-  },
-  {
-   "id": "axis-cleartrip-dec26",
-   "title": "Up to ₹700 off Cleartrip domestic flights",
-   "detail": "Code CTADNAIR; also hotel, bus and train discounts. Axis credit and debit cards.",
-   "bank": "AXIS",
-   "cards": [],
-   "tags": [
-    "travel_online"
-   ],
-   "start": "2026-12-21",
-   "end": "2026-12-31",
-   "url": "https://www.axis.bank.in/offers/cleartrip-offers/instant-discount-offers-on-cleartrip"
-  },
-  {
-   "id": "icici-mmt-monday-dec26",
-   "title": "10% off MakeMyTrip domestic flights on Mondays, up to ₹1,800",
-   "detail": "Code FLYMON, minimum ₹5,000, ICICI credit card full swipe. International flights 10% up to ₹7,500 (MMTICICIINT).",
-   "bank": "ICICI",
-   "cards": [],
-   "tags": [
-    "travel_online"
-   ],
-   "start": "2026-10-01",
-   "end": "2026-12-31",
-   "url": "https://www.icici.bank.in/campaigns/bonanza/index"
   },
   {
    "id": "hdfc-ixigo-voucher-jan27",
